@@ -662,13 +662,18 @@
       {
         "filename": "Light_Ornament.kicad_sch",
         "name": "Light_Ornament",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "ee311fd7-efe9-4a12-ad3e-f67f10f43324"
       }
     ],
     "used_designators": "#PWR1-10,C1-2,D1-11,J1,L1,R1-4,RV1,U1-2",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "ee311fd7-efe9-4a12-ad3e-f67f10f43324",
+      "Light_Ornament"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
